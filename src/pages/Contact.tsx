@@ -179,6 +179,7 @@ const ContactPage = () => (
                   direction="row"
                   justifyContent="space-between"
                   sx={{
+                    gap: 1,
                     py: 0.25,
                     px: 1,
                     mx: -1,
@@ -192,7 +193,7 @@ const ContactPage = () => (
                     {day}
                     {i === todayIndex && ' (today)'}
                   </Typography>
-                  <Typography variant="body2" sx={{ fontWeight: 'inherit' }}>
+                  <Typography variant="body2" sx={{ fontWeight: 'inherit', whiteSpace: 'pre-line', textAlign: 'right' }}>
                     {hours === 'CLOSED' ? 'Closed' : hours}
                   </Typography>
                 </Stack>
