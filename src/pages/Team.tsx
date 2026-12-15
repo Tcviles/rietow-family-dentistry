@@ -31,7 +31,10 @@ const staffPhotos: Photo[] = [
 // Staff without a headshot yet show their initial instead of a borrowed photo.
 const staffMembers: { name: string; image?: string }[] = [
   { name: 'Chelsea' },
+  { name: 'Emma' },
+  { name: 'Gail' },
   { name: 'Gloria', image: require('../assets/staff-pics/GloriaHeadshot.webp') },
+  { name: 'Jenny' },
   { name: 'Kim', image: require('../assets/staff-pics/KimHeadshot.webp') },
   { name: 'Lisa' },
   { name: 'Libby' },
