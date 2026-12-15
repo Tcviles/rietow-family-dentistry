@@ -40,7 +40,7 @@ function Hours() {
       </Typography>
 
       {officeHours.map(({ day, hours }) => (
-        <Typography key={day} variant="body1">
+        <Typography key={day} variant="body1" sx={{ whiteSpace: 'pre-line' }}>
           {day}: {hours}
         </Typography>
       ))}
